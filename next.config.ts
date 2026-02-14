@@ -2,9 +2,11 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  output: 'export',
   images: {
-    domains: ['images.unsplash.com', 'fastly.picsum.photos'],
+    unoptimized: true,
   },
+  basePath: '/crystals-landing-page',
 };
 
 export default nextConfig;
