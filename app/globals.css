@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #0ea5e9;
+    --color-secondary: #8b5cf6;
+    --color-accent: #f472b6;
+  }
+
+  body {
+    @apply bg-gradient-to-br from-slate-50 via-blue-50 to-purple-50;
+    @apply text-slate-800;
+    @apply min-h-screen;
+  }
+
+  /* 神秘渐变背景 */
+  .mystical-gradient {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+
+  /* 水晶光效 */
+  .crystal-glow {
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0.3),
+                0 0 60px rgba(14, 165, 233, 0.2);
+  }
+
+  /* 文字渐变 */
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+}
+
+@layer components {
+  /* 玻璃态卡片 */
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-lg;
+    @apply border border-white/20 rounded-2xl;
+    @apply shadow-xl;
+  }
+
+  /* 输入框样式 */
+  .mystical-input {
+    @apply w-full px-4 py-3;
+    @apply bg-white/80 backdrop-blur;
+    @apply border-2 border-purple-200 rounded-2xl;
+    @apply focus:border-purple-400 focus:ring-4 focus:ring-purple-200/50;
+    @apply transition-all duration-300;
+    @apply text-slate-800 placeholder:text-slate-400;
+  }
+
+  /* 主按钮 */
+  .btn-primary {
+    @apply px-10 py-4;
+    @apply bg-gradient-to-r from-purple-600 to-pink-600;
+    @apply text-white font-bold rounded-2xl;
+    @apply shadow-xl hover:shadow-2xl hover:shadow-purple-500/50;
+    @apply transform hover:-translate-y-1 active:translate-y-0 active:scale-95;
+    @apply transition-all duration-300;
+  }
+
+  /* 五行颜色 - 统一色彩系统 */
+  .wood-element { @apply text-emerald-700; }
+  .fire-element { @apply text-rose-600; }
+  .earth-element { @apply text-amber-700; }
+  .metal-element { @apply text-slate-600; }
+  .water-element { @apply text-sky-600; }
+
+  .bg-wood { @apply bg-emerald-50; }
+  .bg-fire { @apply bg-rose-50; }
+  .bg-earth { @apply bg-amber-50; }
+  .bg-metal { @apply bg-slate-50; }
+  .bg-water { @apply bg-sky-50; }
+}
